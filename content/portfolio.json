@@ -51,7 +51,9 @@
       "artifact": {
         "image": "learning-python-range.webp",
         "alt": "Diagram of a Python range stepping from zero to ninety in increments of ten, excluding 100.",
-        "caption": "The range exercise in loops.py, drawn as a number line."
+        "caption": "The range exercise in loops.py, drawn as a number line.",
+        "width": 1200,
+        "height": 740
       },
       "repository_created": "2026-08-17"
     },
@@ -69,7 +71,9 @@
       "artifact": {
         "image": "learning-matlab-plot.webp",
         "alt": "Illustration of a simple curve plotted from a series of numeric values.",
-        "caption": "A plot for the first planned MATLAB exercise."
+        "caption": "A plot for the first planned MATLAB exercise.",
+        "width": 1200,
+        "height": 740
       },
       "repository_created": "2026-10-14"
     },
@@ -87,7 +91,9 @@
       "artifact": {
         "image": "learning-numpy-shape.webp",
         "alt": "A two-row, four-column array with values from one to eight.",
-        "caption": "The 2 × 4 array from the NumPy practice file."
+        "caption": "The 2 × 4 array from the NumPy practice file.",
+        "width": 1200,
+        "height": 740
       },
       "repository_created": "2026-10-10"
     },
@@ -105,7 +111,9 @@
       "artifact": {
         "image": "sahayog-interface.webp",
         "alt": "Sahayog’s actual landing page showing cooperative gig services and service categories.",
-        "caption": "Sahayog’s landing page, captured from the Flask app."
+        "caption": "Sahayog’s landing page, captured from the Flask app.",
+        "width": 1360,
+        "height": 840
       },
       "demo": "https://sahayog-python.vercel.app",
       "repository_created": "2026-09-11"
@@ -124,7 +132,9 @@
       "artifact": {
         "image": "study-desk-interface.webp",
         "alt": "Study Desk’s Python lesson view with course progress, lesson navigation and the lesson content.",
-        "caption": "The Python lesson view in the Study Desk prototype."
+        "caption": "The Python lesson view in the Study Desk prototype.",
+        "width": 1360,
+        "height": 840
       },
       "repository_created": "2026-10-16"
     }

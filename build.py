@@ -114,7 +114,7 @@ def repository_figure(project, include_entry=False):
         demo_link = f'<a href="{escape(project["demo"])}">Open Sahayog</a>'
     return f"""<figure class="annotated repo-feature">
     <a class="repo-visual" href="assets/{escape(artwork["image"])}">
-    <img loading="lazy" src="assets/{escape(artwork["image"])}" alt="{escape(artwork["alt"])}">
+    <img src="assets/{escape(artwork["image"])}" width="{artwork["width"]}" height="{artwork["height"]}" alt="{escape(artwork["alt"])}">
     <span>View full image</span></a>
     <figcaption>{repository_date}<p>{escape(project["summary"])}</p><p class="visual-caption">{escape(artwork["caption"])}</p>
     <div class="visual-links">{demo_link}{journal_entry}</div></figcaption></figure>"""
