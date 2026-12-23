@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "site"
-data = json.loads((ROOT / "content/portfolio.json").read_text())
+data = json.loads((ROOT / "content/portfolio.json").read_text(encoding="utf-8"))
 name = escape(data["name"])
 projects = data["projects"]
 journal = sorted(data["journal"], key=lambda entry: entry["date"], reverse=True)
@@ -48,7 +48,7 @@ def page(filename, title, content, section):
 <title>{name} — {escape(title)}</title><link rel="stylesheet" href="{root}assets/fonts.css"><link rel="stylesheet" href="{root}style.css"><script defer src="{root}site.js"></script></head>
 <body class="{layout_class}"><a class="skip" href="#main">Skip to content</a>
 <div class="layout"><header class="mast"><a class="brand" href="index.html">{name}</a><details class="menu"><summary><span class="sr-only">Navigation</span><span class="plus" aria-hidden="true"></span></summary><nav aria-label="Primary">{nav}</nav></details></header>
-<div class="pages"><main id="main">{markup}</main><footer><span>{name}</span><a href="#main">Back to top</a></footer></div></div></body></html>""")
+<div class="pages"><main id="main">{markup}</main><footer><span>{name}</span><a href="#main">Back to top</a></footer></div></div></body></html>""", encoding="utf-8")
 
 
 def project_link(project):
@@ -190,3 +190,5 @@ for entry in journal:
     page(url("entry", entry), entry["title"], content, "Journal")
     for alias in entry.get("aliases", []):
         page(url("entry", {"slug": alias}), entry["title"], content, "Journal")
+
+

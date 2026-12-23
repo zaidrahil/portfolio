@@ -3,7 +3,8 @@
   "intro": "I keep my drafts here so I can look back at what changed.",
   "about": [
     "I’m Zaid Rahil. I made this site so I’d have somewhere to keep my work under my own name.",
-    "I don’t post very often. Sometimes I just want to keep an earlier version of something and a few lines about why I changed it."
+    "I don’t post very often. Sometimes I just want to keep an earlier version of something and a few lines about why I changed it.",
+    "I’m also organizing my programming practice into guided learning paths. The Python, MATLAB, NumPy, and pandas projects now have an order, explanations, and exercises to make them easier to revisit."
   ],
   "projects": [
     {
@@ -42,60 +43,63 @@
       "title": "Learn Python",
       "category": "Learning",
       "group": "Learning",
-      "summary": "Short scripts for practicing Python fundamentals, from loops to functions and exceptions.",
+      "summary": "A nine-lesson Python course covering values, input, conditions, loops, collections, functions, files, classes, and small projects.",
       "paragraphs": [
-        "Short scripts for practicing Python fundamentals, from loops to functions and exceptions."
+        "I turned my original Python practice scripts into a clear nine-lesson learning path with explanations, examples, and exercises. The early scripts remain available as reference material."
       ],
       "related_entry": "learn-python-notes",
       "repository": "https://github.com/zaidrahil/learnpython",
       "artifact": {
         "image": "learning-python-range.webp",
         "alt": "Diagram of a Python range stepping from zero to ninety in increments of ten, excluding 100.",
-        "caption": "The range exercise in loops.py, drawn as a number line.",
+        "caption": "The loops lesson explains how range starts, stops, and steps through values.",
         "width": 1200,
         "height": 740
       },
-      "repository_created": "2026-08-17"
+      "repository_created": "2026-08-17",
+      "project_link": "Explore the Python course"
     },
     {
       "slug": "matlab-basics",
       "title": "MATLAB Basics",
       "category": "Learning",
       "group": "Learning",
-      "summary": "A starting notebook for MATLAB practice.",
+      "summary": "A guided MATLAB introduction to variables, arrays, indexing, matrix operations, plotting, loops, and functions.",
       "paragraphs": [
-        "A starting notebook for MATLAB practice."
+        "The MATLAB notebook now introduces the language through worked examples, from array creation and indexing to plotting and simple functions."
       ],
       "related_entry": "matlab-basics-notes",
       "repository": "https://github.com/zaidrahil/matlabbasics",
       "artifact": {
         "image": "learning-matlab-plot.webp",
         "alt": "Illustration of a simple curve plotted from a series of numeric values.",
-        "caption": "A plot for the first planned MATLAB exercise.",
+        "caption": "The introductory notebook moves from numeric arrays to a labeled plot.",
         "width": 1200,
         "height": 740
       },
-      "repository_created": "2026-10-14"
+      "repository_created": "2026-10-14",
+      "project_link": "Explore the MATLAB course"
     },
     {
       "slug": "learning-numpy",
       "title": "Learning NumPy",
       "category": "Learning",
       "group": "Learning",
-      "summary": "Exercises with arrays, shapes, and data types, alongside notebooks on operations and sampling.",
+      "summary": "A guided NumPy path through array creation, shapes, indexing, vectorized operations, reshaping, and random sampling.",
       "paragraphs": [
-        "Exercises with arrays, shapes, and data types, alongside notebooks on operations and sampling."
+        "The notebooks now have a learning order and an accompanying guide that explains array shapes, indexing, broadcasting, and random sampling."
       ],
       "related_entry": "learning-numpy-notes",
       "repository": "https://github.com/zaidrahil/learningnumpy",
       "artifact": {
         "image": "learning-numpy-shape.webp",
         "alt": "A two-row, four-column array with values from one to eight.",
-        "caption": "The 2 × 4 array from the NumPy practice file.",
+        "caption": "The array-shape example shows two rows and four columns.",
         "width": 1200,
         "height": 740
       },
-      "repository_created": "2026-10-10"
+      "repository_created": "2026-10-10",
+      "project_link": "Explore the NumPy course"
     },
     {
       "slug": "sahayog",
@@ -116,16 +120,17 @@
         "height": 840
       },
       "demo": "https://sahayog-python.vercel.app",
-      "repository_created": "2026-09-11"
+      "repository_created": "2026-09-11",
+      "project_link": "Explore Sahayog"
     },
     {
       "slug": "ai-study-assistant",
       "title": "AI Study Assistant",
       "category": "Projects",
       "group": "Projects",
-      "summary": "An idea for a personalized study guide. The current Study Desk prototype has programming lessons and progress tracking.",
+      "summary": "A browser-based study prototype with ordered programming lessons, practice questions, and saved learner progress.",
       "paragraphs": [
-        "An idea for a personalized study guide. The current Study Desk prototype has programming lessons and progress tracking."
+        "A browser-based study prototype with ordered programming lessons, practice questions, and saved learner progress."
       ],
       "related_entry": "ai-study-assistant-notes",
       "repository": "https://github.com/zaidrahil/ai-study-assisant",
@@ -136,7 +141,28 @@
         "width": 1360,
         "height": 840
       },
-      "repository_created": "2026-10-16"
+      "repository_created": "2026-10-16",
+      "project_link": "Explore the study project"
+    },
+    {
+      "slug": "pandas-learning",
+      "title": "Pandas Learning Course",
+      "category": "Learning",
+      "group": "Learning",
+      "summary": "A five-notebook course on Series and DataFrames, selecting and filtering data, updates, grouping, and cleaning.",
+      "paragraphs": [
+        "I organized my pandas practice into five notebooks and added a guide explaining the methods and decisions behind the examples. The large optional survey dataset is kept outside the repository."
+      ],
+      "related_entry": "learning-paths-progress",
+      "repository": "https://github.com/zaidrahil/zaidrahil/tree/main/pandas-learning",
+      "artifact": {
+        "image": "learning-pandas-dataframe.svg",
+        "alt": "A small table diagram with labeled rows and columns representing a pandas DataFrame.",
+        "caption": "The course builds from labeled tables to filtering, cleaning, and group summaries.",
+        "width": 1360,
+        "height": 840
+      },
+      "project_link": "Explore the pandas course"
     }
   ],
   "journal": [
@@ -203,6 +229,19 @@
         "My idea is a study guide that adapts to what someone already understands. The current repository is Study Desk, a browser-based prototype with ordered lessons, practice questions, and saved progress.",
         "The next thing I want to explore is how an assistant could use a learner’s answer to suggest what to practice next. A useful suggestion should point to a specific gap and give the learner something concrete to try."
       ]
+    },
+    {
+      "slug": "learning-paths-progress",
+      "date": "2026-12-23",
+      "title": "Making my learning projects easier to follow",
+      "summary": "I turned Python practice notes into a nine-lesson course and added guided paths for MATLAB, NumPy, and pandas.",
+      "paragraphs": [
+        "I had collected plenty of code while learning, but it was hard to follow later without explanations or a clear order. I started organizing the material so each topic has a place in a learning path.",
+        "The Python repository now has nine lessons, from values and input through loops, collections, functions, files, classes, and small projects. I kept the earlier scripts as references while making the lessons the recommended starting point.",
+        "I also expanded the MATLAB notebook into a guided introduction and added an ordered guide to my NumPy notebooks. For pandas, I grouped five notebooks around loading data, DataFrames, filtering, updates, and analysis, with a separate explanation guide.",
+        "I want the repositories to help someone understand why an example works, not just copy the code. The next step is to keep improving the practice examples as I learn more."
+      ]
     }
   ]
 }
+
